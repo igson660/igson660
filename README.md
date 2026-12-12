@@ -39,45 +39,27 @@ Fora do trabalho, atuo no desenvolvimento voluntário da **[ONG Pais Afetivos](h
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://psiris-one.vercel.app"><img src="assets/psiris.png" width="380" alt="PsiRIS" /></a><br />
+    <td valign="top">
+      <a href="https://psiris-one.vercel.app"><img src="assets/psiris.png" width="600" alt="PsiRIS" /></a><br />
       <strong><a href="https://psiris-one.vercel.app">PsiRIS</a></strong><br />
       <sub>Plataforma para aplicar o inventário IRIS de riscos psicossociais: QR code para respondentes, painéis por grupo e relatórios em PDF assinados por psicólogos.</sub><br />
       <sub><em>Next.js 15 · tRPC · Drizzle · PostgreSQL · pdfkit</em></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://atdmais.vercel.app"><img src="assets/atendemais.png" width="380" alt="Atendemais" /></a><br />
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://atdmais.vercel.app"><img src="assets/atendemais.png" width="600" alt="Atendemais" /></a><br />
       <strong><a href="https://atdmais.vercel.app">Atendemais</a></strong><br />
       <sub>Central de fretes: solicitação e acompanhamento de entregas, cadastro de motoristas, mensalidades e área administrativa.</sub><br />
       <sub><em>Next.js 15 · React 19 · PostgreSQL · OAuth · Vitest</em></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://ead-agender.vercel.app"><img src="assets/studio-ieptec.png" width="380" alt="Studio IEPTEC" /></a><br />
+    <td valign="top">
+      <a href="https://ead-agender.vercel.app"><img src="assets/studio-ieptec.png" width="600" alt="Studio IEPTEC" /></a><br />
       <strong><a href="https://ead-agender.vercel.app">Studio IEPTEC</a></strong><br />
       <sub>Agendamento de uso do estúdio da instituição, com aprovação, rejeição e histórico auditável de cada solicitação.</sub><br />
       <sub><em>Next.js 15 · Drizzle · PostgreSQL · Zod</em></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://profuncionario.vercel.app"><img src="assets/profuncionario.png" width="380" alt="Profuncionário" /></a><br />
-      <strong><a href="https://profuncionario.vercel.app">Profuncionário</a></strong><br />
-      <sub>Registro de frequência presencial com geração automática da folha A4 para impressão e assinatura via Gov.br.</sub><br />
-      <sub><em>React · TypeScript · Vite · Tailwind</em></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://soteio.vercel.app"><img src="assets/sorteio.png" width="380" alt="Sorteio IEPTEC" /></a><br />
-      <strong><a href="https://soteio.vercel.app">Sorteio IEPTEC</a></strong><br />
-      <sub>Sorteio de participantes com identidade visual institucional, lista em tempo real, exportação JSON/CSV e envio do resultado por e-mail.</sub><br />
-      <sub><em>Next.js 14 · React 18 · Tailwind · EmailJS</em></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://play-groups.vercel.app"><img src="assets/grupos-de-audio.png" width="380" alt="Grupos de Áudio" /></a><br />
-      <strong><a href="https://play-groups.vercel.app">Grupos de Áudio</a></strong><br />
-      <sub>Player de grupos de áudio com navegação editorial, lista numerada e biblioteca organizada por grupo.</sub><br />
-      <sub><em>React · TypeScript · Vite · Express</em></sub>
     </td>
   </tr>
 </table>
@@ -87,7 +69,6 @@ Fora do trabalho, atuo no desenvolvimento voluntário da **[ONG Pais Afetivos](h
 - **[SGP](https://sgp-front-one.vercel.app)** — gestão de pessoas para igrejas: regionais, igrejas, congregações, membros e encontros (Next.js 16 · Django REST · PostgreSQL)
 - **[Bolsa Clara](https://intinerario-v.vercel.app)** — dashboard de BI para assistência estudantil com 9 gráficos, filtros avançados, importação SICAF e exportação em PDF (Next.js 15 · Recharts · jsPDF)
 - **[Consulta PMAC](https://alocacao-kohl.vercel.app)** — consulta de correspondências entre áreas de formação e funções da PMAC, processada no navegador (Next.js 15 · React 19)
-- **[Dashboard de Campanha](https://dash-jamyl.vercel.app)** — análise de dados eleitorais com gráficos e recortes por região (Next.js 15 · Recharts · Motion)
 
 ---
 
