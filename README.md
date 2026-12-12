@@ -22,9 +22,16 @@ Construo aplicações web de ponta a ponta — da modelagem de dados à interfac
 
 Trabalho com **Next.js e React no front-end** e **Node.js, Django e PostgreSQL no back-end**, cuidando também de autenticação, geração de relatórios em PDF, integrações e deploy na Vercel. Gosto de interface limpa, código tipado e testes que dão segurança para evoluir o produto.
 
-- **Graduado em Análise e Desenvolvimento de Sistemas**, com **pós-graduação no IARTES** (Acre)
-- Desenvolvimento voluntário na **[ONG Pais Afetivos](https://github.com/GrupoCPB/paisafetivos-web-frontend)** (Grupo CPB)
-- Fora do código, treino jiu-jitsu
+Minha especialização é em **engenharia de testes com inteligência artificial**: automação de testes, TDD e uso de IA para gerar, priorizar e avaliar casos de teste.
+
+Fora do trabalho, atuo no desenvolvimento voluntário da **[ONG Pais Afetivos](https://github.com/GrupoCPB/paisafetivos-web-frontend)** (Grupo CPB) e treino jiu-jitsu.
+
+---
+
+## Formação
+
+- **Especialização em Engenharia de Testes de Software com Inteligência Artificial (IARTES)** — UFAC, 405 h, convênio UFAC · Motorola · Flextronics · Fundape
+- **Graduação em Análise e Desenvolvimento de Sistemas**
 
 ---
 
@@ -96,7 +103,19 @@ Trabalho com **Next.js e React no front-end** e **Node.js, Django e PostgreSQL n
 
 **Ferramentas**
 
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" /> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" /> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black" alt="Prettier" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+
+**Testes e qualidade**
+
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+<img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
+<img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" alt="Testing Library" />
+<img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+<img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black" alt="Prettier" />
 
 ---
 
@@ -119,7 +138,7 @@ Trabalho com **Next.js e React no front-end** e **Node.js, Django e PostgreSQL n
 
 <br />
 
-I'm a full-stack developer based in Rio Branco, Brazil, with a degree in Systems Analysis and Development and a postgraduate specialisation at IARTES. I build web applications from data modelling to interface, working mainly with **Next.js, React and TypeScript** on the front end and **Node.js, Django and PostgreSQL** on the back end, shipping on Vercel.
+I'm a full-stack developer based in Rio Branco, Brazil, with a degree in Systems Analysis and Development and a postgraduate specialisation in AI-driven software test engineering at IARTES/UFAC. I build web applications from data modelling to interface, working mainly with **Next.js, React and TypeScript** on the front end and **Node.js, Django and PostgreSQL** on the back end, shipping on Vercel.
 
 Recent work includes **PsiRIS** (psychosocial risk assessment with QR-code surveys and signed PDF reports), **Atendemais** (freight operations platform) and **SGP** (church management system), besides dashboards and internal tools for public education and health services.
 
