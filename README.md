@@ -22,7 +22,7 @@ Construo aplicações web de ponta a ponta — da modelagem de dados à interfac
 
 Trabalho com **Next.js e React no front-end** e **Node.js, Django e PostgreSQL no back-end**, cuidando também de autenticação, geração de relatórios em PDF, integrações e deploy na Vercel. Gosto de interface limpa, código tipado e testes que dão segurança para evoluir o produto.
 
-- Cursando **Análise e Desenvolvimento de Sistemas**
+- **Graduado em Análise e Desenvolvimento de Sistemas**, com **pós-graduação no IARTES** (Acre)
 - Desenvolvimento voluntário na **[ONG Pais Afetivos](https://github.com/GrupoCPB/paisafetivos-web-frontend)** (Grupo CPB)
 - Fora do código, treino jiu-jitsu
 
@@ -136,7 +136,7 @@ Trabalho com **Next.js e React no front-end** e **Node.js, Django e PostgreSQL n
 
 <br />
 
-I'm a full-stack developer based in Rio Branco, Brazil, building web applications from data modelling to interface. I work mainly with **Next.js, React and TypeScript** on the front end and **Node.js, Django and PostgreSQL** on the back end, shipping on Vercel.
+I'm a full-stack developer based in Rio Branco, Brazil, with a degree in Systems Analysis and Development and a postgraduate specialisation at IARTES. I build web applications from data modelling to interface, working mainly with **Next.js, React and TypeScript** on the front end and **Node.js, Django and PostgreSQL** on the back end, shipping on Vercel.
 
 Recent work includes **PsiRIS** (psychosocial risk assessment with QR-code surveys and signed PDF reports), **Atendemais** (freight operations platform) and **SGP** (church management system), besides dashboards and internal tools for public education and health services.
 
